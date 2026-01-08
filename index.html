@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>ChatGPT UI Clone</title>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="app">
+
+ 
+  <aside class="sidebar">
+
+    <div>
+      <div class="logo">
+        <i data-lucide="message-square"></i>
+      </div>
+
+      <nav class="menu">
+        <div class="menu-item">
+          <i data-lucide="plus"></i>
+          New chat
+        </div>
+
+        <div class="menu-item">
+          <i data-lucide="search"></i>
+          Search chats
+        </div>
+
+        <div class="menu-item">
+          <i data-lucide="image"></i>
+          Images <span class="new">NEW</span>
+        </div>
+
+        <div class="menu-item">
+          <i data-lucide="layout-grid"></i>
+          Apps
+        </div>
+
+        <div class="menu-item">
+          <i data-lucide="folder"></i>
+          Projects
+        </div>
+      </nav>
+    </div>
+
+    <div class="sidebar-bottom">
+      <div class="user">
+        <span class="avatar">kk</span>
+        <span class="plan">Free</span>
+      </div>
+      <button class="upgrade">Upgrade</button>
+    </div>
+
+  </aside>
+
+
+  <main class="main">
+
+    
+    <header class="topbar">
+      <div class="model">
+        ChatGPT <i data-lucide="chevron-down"></i>
+      </div>
+
+      <div class="offer">
+        <i data-lucide="gift"></i>
+        Free offer
+      </div>
+
+      <div class="icons">
+        <i data-lucide="settings"></i>
+      </div>
+    </header>
+
+  
+    <section class="center">
+      <h1>Where should we begin?</h1>
+    </section>
+
+ 
+    <footer class="input-wrapper">
+      <div class="input-box">
+        <i data-lucide="plus"></i>
+        <input type="text" placeholder="Ask anything" />
+        <i data-lucide="mic"></i>
+        <i data-lucide="send"></i>
+      </div>
+    </footer>
+
+  </main>
+
+</div>
+
+<script>
+  lucide.createIcons();
+</script>
+
+</body>
+</html>
